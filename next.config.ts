@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    dangerouslyAllowSVG: true,
+    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
     // Serve AVIF (smaller than WebP) where supported, falling back to WebP.
     formats: ["image/avif", "image/webp"],
     // 75 = default (carousel); 95 = near-lossless for the lightbox, where
