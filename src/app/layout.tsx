@@ -7,7 +7,8 @@ import CursorReticle from "../components/CursorReticle";
 import "./globals.css";
 import "./evolution.css";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://portfolio-murex-beta-50.vercel.app";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
