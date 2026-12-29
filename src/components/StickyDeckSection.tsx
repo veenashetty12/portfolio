@@ -789,6 +789,15 @@ export default function StickyDeckSection({
     hue: string;
     spec: EngineeringSpec;
   } | null>(null);
+
+  useEffect(() => {
+    if (!inspectSpec) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setInspectSpec(null);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [inspectSpec]);
   /* Active slide index, mirrored from render()'s imperative scrub so the
      image-gating logic below (a plain render decision, not layout/paint)
      can read it without touching the opacity/transform writes themselves. */
@@ -1456,11 +1465,12 @@ export default function StickyDeckSection({
             role="dialog"
             aria-modal="true"
             aria-label={`${inspectSpec.title} Engineering Inspector`}
+            data-lenis-prevent
             onClick={() => setInspectSpec(null)}
             style={{
               position: "fixed",
               inset: 0,
-              zIndex: 10000,
+              zIndex: 9990,
               background: "rgba(13,11,9,0.86)",
               backdropFilter: "blur(10px)",
               display: "flex",
@@ -1470,6 +1480,7 @@ export default function StickyDeckSection({
             }}
           >
             <div
+              data-lenis-prevent
               onClick={(e) => e.stopPropagation()}
               style={{
                 width: "100%",

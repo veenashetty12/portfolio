@@ -50,6 +50,7 @@ export default function HeroSection({
   portfolioSectionRef,
 }: HeroSectionProps) {
   const runwayRef = useRef<HTMLDivElement>(null);
+  const atmoRef = useRef<HTMLDivElement>(null);
   const topGroupRef = useRef<HTMLSpanElement>(null);
   const bottomGroupRef = useRef<HTMLSpanElement>(null);
   const topCharRefs = useRef<(HTMLSpanElement | null)[]>([]);
@@ -474,6 +475,32 @@ export default function HeroSection({
     revertOnUpdate: true,
   });
 
+  useEffect(() => {
+    const el = atmoRef.current;
+    if (!el) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    let raf = 0;
+    let tx = 68;
+    let ty = 46;
+    const onMove = (e: PointerEvent) => {
+      tx = (e.clientX / window.innerWidth) * 100;
+      ty = (e.clientY / window.innerHeight) * 100;
+      if (!raf) {
+        raf = requestAnimationFrame(() => {
+          el.style.setProperty("--hero-mx", `${tx.toFixed(1)}%`);
+          el.style.setProperty("--hero-my", `${ty.toFixed(1)}%`);
+          raf = 0;
+        });
+      }
+    };
+    window.addEventListener("pointermove", onMove, { passive: true });
+    return () => {
+      window.removeEventListener("pointermove", onMove);
+      if (raf) cancelAnimationFrame(raf);
+    };
+  }, []);
+
   return (
     <div ref={runwayRef} className={`hero-runway${motionEnabled ? "" : " hero-runway--static"}`} id="hero">
       {/*
@@ -491,6 +518,12 @@ export default function HeroSection({
             opacity: loaderSnapshot.active ? 1 : undefined,
           }}
         >
+          <div ref={atmoRef} className="hero-atmo" aria-hidden="true">
+            <div className="hero-atmo-grid" />
+            <div className="hero-atmo-spotlight" />
+            <div className="hero-atmo-laptop-glow" />
+            <div className="hero-atmo-coords">12.30° N · 76.64° E · MYSURU</div>
+          </div>
           <InteractiveModel
             portfolioSectionRef={portfolioSectionRef}
             renderLaptop={renderLaptop}

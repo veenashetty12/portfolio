@@ -3583,11 +3583,93 @@ canvas.glass-image-canvas {
   content: "";
   position: absolute;
   inset: 0;
-  z-index: 0;
+  z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 46% 44% at 12% 86%, rgba(var(--accent-rgb), 0.09), transparent 66%),
-    radial-gradient(ellipse 40% 40% at 22% 30%, rgba(143, 168, 196, 0.05), transparent 72%);
+    radial-gradient(ellipse 46% 44% at 72% 52%, rgba(56, 189, 248, 0.14), transparent 68%),
+    radial-gradient(ellipse 42% 40% at 14% 84%, rgba(52, 211, 153, 0.11), transparent 66%),
+    radial-gradient(ellipse 38% 32% at 50% 0%, rgba(56, 189, 248, 0.08), transparent 72%);
+}
+
+/* Layered Midnight Slate atmosphere behind the 3D MacBook canvas */
+.hero-atmo {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  --hero-mx: 72%;
+  --hero-my: 52%;
+}
+
+/* Crisp blueprint dot + hairline grid faded toward the edges */
+.hero-atmo-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle, rgba(56, 189, 248, 0.22) 1px, transparent 1px),
+    linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px, 96px 96px, 96px 96px;
+  -webkit-mask-image: radial-gradient(ellipse 82% 76% at 52% 48%, #000 32%, transparent 94%);
+  mask-image: radial-gradient(ellipse 82% 76% at 52% 48%, #000 32%, transparent 94%);
+  opacity: 0.72;
+}
+
+/* Soft mouse-reactive spotlight illuminating the grid & canvas */
+.hero-atmo-spotlight {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    460px circle at var(--hero-mx) var(--hero-my),
+    rgba(56, 189, 248, 0.12),
+    rgba(52, 211, 153, 0.04) 40%,
+    transparent 70%
+  );
+  transition: opacity 0.4s ease;
+}
+
+/* Grounded rim glow beneath the floating 3D MacBook (desktop) */
+.hero-atmo-laptop-glow {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .hero-atmo-laptop-glow {
+    display: block;
+    position: absolute;
+    right: 6%;
+    top: 63%;
+    width: min(44vw, 620px);
+    height: 110px;
+    border-radius: 50%;
+    background: radial-gradient(
+      ellipse at center,
+      rgba(56, 189, 248, 0.16) 0%,
+      rgba(52, 211, 153, 0.06) 44%,
+      transparent 74%
+    );
+    filter: blur(22px);
+  }
+}
+
+/* Ultra-subtle corner telemetry marker */
+.hero-atmo-coords {
+  position: absolute;
+  right: 28px;
+  bottom: 24px;
+  font-family: var(--font-jetbrains), monospace;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: rgba(148, 163, 184, 0.34);
+  text-transform: uppercase;
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .hero-atmo-coords {
+    display: block;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
