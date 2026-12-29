@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <rect width="960" height="600" fill="#070B12"/>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(228,222,207,0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="600" fill="url(#grid)"/>
+  <rect x="32" y="32" width="896" height="536" rx="20" fill="rgba(21,18,15,0.8)" stroke="rgba(228,222,207,0.14)" stroke-width="1.5"/>
+  <circle cx="64" cy="64" r="5" fill="#F87171"/>
+  <circle cx="82" cy="64" r="5" fill="#FBBF24"/>
+  <circle cx="100" cy="64" r="5" fill="#34D399"/>
+  <text x="124" y="68" fill="#60A5FA" font-family="monospace" font-size="12" letter-spacing="2">02 / SALONFLOW · DATA &amp; INFRA</text>
+  <text x="64" y="122" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="34" font-weight="800">Deterministic Migrations &amp; Docker</text>
+  <text x="64" y="156" fill="#60A5FA" font-family="Georgia, serif" font-style="italic" font-size="20">Flyway SQL versioning · PostgreSQL integrity</text>
+    <rect x="64" y="195" width="832" height="72" rx="12" fill="#15120F" stroke="rgba(228,222,207,0.12)" stroke-width="1.2"/>
+  <circle cx="94" cy="231" r="5" fill="#60A5FA"/>
+  <text x="116" y="225" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Flyway Versioned Migrations</text>
+  <text x="116" y="247" fill="#94A3B8" font-family="monospace" font-size="13">Auditable, repeatable SQL schema evolution across environments</text>  <rect x="64" y="283" width="832" height="72" rx="12" fill="#15120F" stroke="rgba(228,222,207,0.12)" stroke-width="1.2"/>
+  <circle cx="94" cy="319" r="5" fill="#60A5FA"/>
+  <text x="116" y="313" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Relational Integrity</text>
+  <text x="116" y="335" fill="#94A3B8" font-family="monospace" font-size="13">Foreign keys linking customers, services, stylists, and bookings</text>  <rect x="64" y="371" width="832" height="72" rx="12" fill="#15120F" stroke="rgba(228,222,207,0.12)" stroke-width="1.2"/>
+  <circle cx="94" cy="407" r="5" fill="#60A5FA"/>
+  <text x="116" y="401" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Containerized Deployment</text>
+  <text x="116" y="423" fill="#94A3B8" font-family="monospace" font-size="13">Docker setup for consistent local and production parity</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <rect width="960" height="600" fill="#070B12"/>
+  <rect x="28" y="28" width="904" height="544" rx="18" fill="#0F1623" stroke="rgba(228,222,207,0.14)"/>
+  <text x="58" y="64" fill="#34D399" font-family="monospace" font-size="12">API SECURITY &amp; LATENCY OPTIMIZATION · 12+ ENDPOINTS</text>
+  <text x="58" y="106" fill="#E2E8F0" font-family="system-ui" font-size="30" font-weight="800">Page Latency Cut by 1.8 Seconds</text>
+  <rect x="58" y="138" width="844" height="150" rx="12" fill="#162032" stroke="rgba(228,222,207,0.1)"/>
+  <text x="80" y="170" fill="#94A3B8" font-family="monospace" font-size="12">BEFORE: Redundant per-request DB check (2.15s)</text>
+  <rect x="80" y="184" width="760" height="24" rx="6" fill="rgba(248,113,113,0.35)" stroke="#F87171"/>
+  <text x="80" y="238" fill="#34D399" font-family="monospace" font-size="12">AFTER: Streamlined Neon + SWR check (0.35s) · -1.80s saved</text>
+  <rect x="80" y="250" width="140" height="24" rx="6" fill="rgba(52,211,153,0.35)" stroke="#34D399"/>
+  <rect x="58" y="314" width="268" height="220" rx="12" fill="#162032" stroke="rgba(52,211,153,0.25)"/>
+  <text x="78" y="350" fill="#34D399" font-family="monospace" font-size="12">01 · CSRF GUARD</text>
+  <text x="78" y="382" fill="#E2E8F0" font-family="system-ui" font-size="18" font-weight="700">Origin Verification</text>
+  <text x="78" y="414" fill="#94A3B8" font-family="monospace" font-size="11">Rejects cross-site mutating</text>
+  <text x="78" y="434" fill="#94A3B8" font-family="monospace" font-size="11">POST/PATCH/DELETE calls</text>
+  <rect x="346" y="314" width="268" height="220" rx="12" fill="#162032" stroke="rgba(56,189,248,0.25)"/>
+  <text x="366" y="350" fill="#38BDF8" font-family="monospace" font-size="12">02 · RATE LIMITER</text>
+  <text x="366" y="382" fill="#E2E8F0" font-family="system-ui" font-size="18" font-weight="700">60 req / min / IP</text>
+  <text x="366" y="414" fill="#94A3B8" font-family="monospace" font-size="11">In-memory sliding window</text>
+  <text x="366" y="434" fill="#94A3B8" font-family="monospace" font-size="11">HTTP 429 on burst abuse</text>
+  <rect x="634" y="314" width="268" height="220" rx="12" fill="#162032" stroke="rgba(96,165,250,0.25)"/>
+  <text x="654" y="350" fill="#60A5FA" font-family="monospace" font-size="12">03 · ZOD CONTRACTS</text>
+  <text x="654" y="382" fill="#E2E8F0" font-family="system-ui" font-size="18" font-weight="700">Strict Schema Parse</text>
+  <text x="654" y="414" fill="#94A3B8" font-family="monospace" font-size="11">Runtime payload validation</text>
+  <text x="654" y="434" fill="#94A3B8" font-family="monospace" font-size="11">before Prisma ORM writes</text>
+</svg>
