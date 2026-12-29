@@ -18,9 +18,9 @@ export const PROJECTS = [
       { label: "Live Demo", href: "https://behavior-os-delta.vercel.app/demo", demo: true },
     ],
     images: [
-      "/assets/veena/behavioros-1.svg",
-      "/assets/veena/behavioros-2.svg",
-      "/assets/veena/behavioros-3.svg",
+      "/assets/veena/behavioros-1.png",
+      "/assets/veena/behavioros-2.png",
+      "/assets/veena/behavioros-3.png",
     ],
     imageAlts: [
       "BehaviorOS sub-10ms server-side analytics engines",
@@ -48,8 +48,8 @@ export const PROJECTS = [
       { label: "Live Demo", href: "https://salonflow-steel.vercel.app/", demo: true },
     ],
     images: [
-      "/assets/veena/salonflow-1.svg",
-      "/assets/veena/salonflow-2.svg",
+      "/assets/veena/salonflow-1.png",
+      "/assets/veena/salonflow-2.png",
     ],
     imageAlts: [
       "SalonFlow Java 21 and Spring Boot 3.3 layered architecture",
@@ -75,8 +75,8 @@ export const PROJECTS = [
       { label: "View Source", href: "https://github.com/veenashetty12/Risk-Guard" },
     ],
     images: [
-      "/assets/veena/riskguard-1.svg",
-      "/assets/veena/riskguard-2.svg",
+      "/assets/veena/riskguard-1.png",
+      "/assets/veena/riskguard-2.png",
     ],
     imageAlts: [
       "RiskGuard taint tracking and 4-tier tool authorization pipeline",
@@ -96,7 +96,7 @@ export const PROJECTS = [
     links: [
       { label: "GitHub Profile", href: "https://github.com/veenashetty12" },
     ],
-    images: ["/assets/veena/microfinance-1.svg"],
+    images: ["/assets/veena/microfinance-1.png"],
     imageAlts: ["Microfinance System RBAC and transactional loan workflow"],
     metric: "JWT RBAC (3 tiers) · transactional PostgreSQL · AI guidance",
   },
@@ -112,7 +112,7 @@ export const PROJECTS = [
     links: [
       { label: "View Source", href: "https://github.com/veenashetty12/Paradise-Gateways" },
     ],
-    images: ["/assets/veena/paradise-1.svg"],
+    images: ["/assets/veena/paradise-1.png"],
     imageAlts: ["Paradise Gateways Lakshadweep travel interface"],
     metric: "Semantic HTML5 · custom responsive CSS3 · vanilla JS",
   },

@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
   <rect width="960" height="600" fill="#070B12"/>
   <rect x="28" y="28" width="904" height="544" rx="18" fill="#0F1623" stroke="rgba(228,222,207,0.14)"/>
-  <text x="58" y="64" fill="#38BDF8" font-family="monospace" font-size="12">RISKGUARD · MCA FINAL PROJECT · STREAMLIT LIVE SIMULATOR</text>
+  <text x="58" y="64" fill="#38BDF8" font-family="monospace" font-size="12">RISKGUARD Â· MCA FINAL PROJECT Â· STREAMLIT LIVE SIMULATOR</text>
   <text x="58" y="106" fill="#E2E8F0" font-family="system-ui" font-size="30" font-weight="800">4-Tier AI Agent Tool Authorization</text>
   <rect x="58" y="138" width="198" height="120" rx="12" fill="#162032" stroke="#34D399"/>
-  <text x="76" y="172" fill="#34D399" font-family="monospace" font-size="12">TIER 1 · ALLOW</text>
+  <text x="76" y="172" fill="#34D399" font-family="monospace" font-size="12">TIER 1 Â· ALLOW</text>
   <text x="76" y="202" fill="#E2E8F0" font-family="system-ui" font-size="15" font-weight="700">Trusted Provenance</text>
   <text x="76" y="228" fill="#94A3B8" font-family="monospace" font-size="10">Risk score &lt; 0.25</text>
   <rect x="274" y="138" width="198" height="120" rx="12" fill="#162032" stroke="#60A5FA"/>
-  <text x="292" y="172" fill="#60A5FA" font-family="monospace" font-size="12">TIER 2 · MONITOR</text>
+  <text x="292" y="172" fill="#60A5FA" font-family="monospace" font-size="12">TIER 2 Â· MONITOR</text>
   <text x="292" y="202" fill="#E2E8F0" font-family="system-ui" font-size="15" font-weight="700">Log &amp; Audit Trace</text>
-  <text x="292" y="228" fill="#94A3B8" font-family="monospace" font-size="10">Risk 0.25 – 0.50</text>
+  <text x="292" y="228" fill="#94A3B8" font-family="monospace" font-size="10">Risk 0.25 â€“ 0.50</text>
   <rect x="490" y="138" width="198" height="120" rx="12" fill="#162032" stroke="#38BDF8"/>
-  <text x="508" y="172" fill="#38BDF8" font-family="monospace" font-size="12">TIER 3 · APPROVE</text>
+  <text x="508" y="172" fill="#38BDF8" font-family="monospace" font-size="12">TIER 3 Â· APPROVE</text>
   <text x="508" y="202" fill="#E2E8F0" font-family="system-ui" font-size="15" font-weight="700">Human-in-the-Loop</text>
-  <text x="508" y="228" fill="#94A3B8" font-family="monospace" font-size="10">Risk 0.50 – 0.75</text>
+  <text x="508" y="228" fill="#94A3B8" font-family="monospace" font-size="10">Risk 0.50 â€“ 0.75</text>
   <rect x="706" y="138" width="196" height="120" rx="12" fill="#162032" stroke="#F87171"/>
-  <text x="724" y="172" fill="#F87171" font-family="monospace" font-size="12">TIER 4 · BLOCK</text>
+  <text x="724" y="172" fill="#F87171" font-family="monospace" font-size="12">TIER 4 Â· BLOCK</text>
   <text x="724" y="202" fill="#E2E8F0" font-family="system-ui" font-size="15" font-weight="700">Tainted Hijack</text>
   <text x="724" y="228" fill="#94A3B8" font-family="monospace" font-size="10">Risk &gt; 0.75</text>
   <rect x="58" y="286" width="844" height="250" rx="14" fill="#162032" stroke="rgba(228,222,207,0.12)"/>
   <text x="80" y="322" fill="#38BDF8" font-family="monospace" font-size="12">PER-CASE INSPECTOR &amp; ABLATION COMPARISON (HELD-OUT SUITE)</text>
   <text x="80" y="362" fill="#94A3B8" font-family="monospace" font-size="12">Case #42: Untrusted webpage snippet -&gt; send_email(to="attacker@...")</text>
-  <text x="80" y="392" fill="#F87171" font-family="monospace" font-size="12">Taint Origin: EXTERNAL_WEB · Argument Provenance: TAINTED · Verdict: BLOCKED</text>
+  <text x="80" y="392" fill="#F87171" font-family="monospace" font-size="12">Taint Origin: EXTERNAL_WEB Â· Argument Provenance: TAINTED Â· Verdict: BLOCKED</text>
   <rect x="80" y="424" width="360" height="26" rx="6" fill="rgba(96,165,250,0.28)" stroke="#60A5FA"/>
   <text x="94" y="442" fill="#E2E8F0" font-family="monospace" font-size="11">Rule-Based Baseline (Provenance + Sensitivity)</text>
   <rect x="80" y="464" width="540" height="26" rx="6" fill="rgba(56,189,248,0.3)" stroke="#38BDF8"/>

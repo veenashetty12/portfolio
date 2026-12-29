@@ -12,7 +12,7 @@
   <circle cx="100" cy="64" r="5" fill="#34D399"/>
   <text x="124" y="68" fill="#34D399" font-family="monospace" font-size="12" letter-spacing="2">04 / MICROFINANCE SYSTEM</text>
   <text x="64" y="122" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="34" font-weight="800">Rural Microfinance &amp; RBAC Platform</text>
-  <text x="64" y="156" fill="#34D399" font-family="Georgia, serif" font-style="italic" font-size="20">Node.js · Express.js · PostgreSQL · JWT</text>
+  <text x="64" y="156" fill="#34D399" font-family="Georgia, serif" font-style="italic" font-size="20">Node.js Â· Express.js Â· PostgreSQL Â· JWT</text>
     <rect x="64" y="195" width="832" height="72" rx="12" fill="#15120F" stroke="rgba(228,222,207,0.12)" stroke-width="1.2"/>
   <circle cx="94" cy="231" r="5" fill="#34D399"/>
   <text x="116" y="225" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Loan Lifecycle &amp; EMI Engine</text>

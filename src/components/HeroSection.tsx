@@ -613,7 +613,7 @@ export default function HeroSection({
                 <div className="hero-laptop-poster__lid">
                   <div className="hero-laptop-poster__screen">
                     <Image
-                      src="/assets/veena/behavioros-1.svg"
+                      src="/assets/veena/behavioros-1.png"
                       alt=""
                       fill
                       sizes="(min-width: 900px) 42vw, 82vw"
