@@ -323,8 +323,8 @@ export const SKILLS: SkillItem[] = [
     id: "python",
     name: "Python",
     category: "Programming",
-    status: "production",
-    summary: "Risk scoring prototypes, evaluation scripts, and Streamlit dashboards.",
+    status: "exploring",
+    summary: "Python (basics) — used for risk scoring prototypes, evaluation scripts, and Streamlit dashboards.",
     projects: ["RiskGuard"],
   },
   {

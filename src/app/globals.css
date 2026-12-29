@@ -376,7 +376,7 @@ select:focus-visible,
   font-family: var(--font-jakarta), sans-serif;
   font-size: 13px;
   font-weight: 500;
-  color: var(--ink-3);
+  color: var(--ink-2);
   padding: 6px 12px;
   border-radius: 100px;
   transition: color var(--t-fast), background var(--t-fast);
@@ -2109,7 +2109,7 @@ select:focus-visible,
 
 .footer-stack {
   justify-self: end;
-  color: var(--ink-4);
+  color: var(--ink-2);
 }
 
 .footer-sub {
@@ -2125,12 +2125,12 @@ select:focus-visible,
   font-family: var(--font-jetbrains), monospace;
   font-size: 11px;
   letter-spacing: 0.04em;
-  color: #5A6670;
+  color: var(--ink-2);
 }
 
 .footer-clock {
   font-variant-numeric: tabular-nums;
-  color: var(--ink-3);
+  color: var(--ink-1);
   letter-spacing: 0.06em;
 }
 
@@ -3267,9 +3267,9 @@ canvas.glass-image-canvas {
 .sd-tag {
   font-size: 10px;
   letter-spacing: 0.06em;
-  color: var(--ink-4);
+  color: var(--ink-1);
   background: var(--surface-2);
-  border: 1px solid var(--border-hairline);
+  border: 1px solid var(--border-subtle);
   border-radius: 4px;
   padding: 3px 8px;
   transition: color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
@@ -3308,7 +3308,7 @@ canvas.glass-image-canvas {
   font-family: var(--font-jetbrains), monospace;
   font-size: 11px;
   font-weight: 500;
-  color: var(--ink-3);
+  color: var(--ink-1);
   letter-spacing: 0.04em;
   flex-shrink: 0;
   transition: color var(--t-fast);
