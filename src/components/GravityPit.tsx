@@ -120,37 +120,63 @@ export default function GravityPit({ pills }: GravityPitProps) {
     });
   }, []);
 
-  /* ── PHASE 1: Apply static grid positions to DOM on mount ── */
+  /* ── PHASE 1: Apply static grid positions to DOM on mount & resize ── */
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
 
-    const m = metricsFor(window.innerWidth);
-    metricsRef.current = m;
-    const W = container.offsetWidth;
-    const positions = buildStaticGrid(W, m, pills, resetWidth(m) + m.GUTTER);
-    staticPos.current = positions;
-    setResetBox({
-      top: m.PAD, right: m.PAD, width: resetWidth(m), height: m.PILL_H, font: m.FONT,
-    });
+    const layoutGrid = () => {
+      const m = metricsFor(window.innerWidth);
+      metricsRef.current = m;
+      const W = container.offsetWidth;
+      if (W <= 0) return;
+      const positions = buildStaticGrid(W, m, pills, resetWidth(m) + m.GUTTER);
+      staticPos.current = positions;
+      setResetBox({
+        top: m.PAD, right: m.PAD, width: resetWidth(m), height: m.PILL_H, font: m.FONT,
+      });
 
-    /* Size and position every pill in the static layout */
-    pills.forEach((label, i) => {
-      const el = pillRefs.current[i];
-      if (!el) return;
-      const pw   = pillWidth(label, m);
-      const pos  = positions[i];
+      /* Size and position every pill in the static layout */
+      pills.forEach((label, i) => {
+        const el = pillRefs.current[i];
+        if (!el) return;
+        const pw   = pillWidth(label, m);
+        const pos  = positions[i];
 
-      el.style.width           = `${pw}px`;
-      el.style.height          = `${m.PILL_H}px`;
-      el.style.fontSize        = `${m.FONT}px`;
-      el.style.transformOrigin = `${pw / 2}px ${m.PILL_H / 2}px`;
-      el.style.transform       = `translate(${pos.x}px, ${pos.y}px) rotate(0rad)`;
-      /* Only add the smooth transition when motion is allowed */
-      if (!reducedMotion) {
-        el.style.transition = "transform 0.3s var(--ease-out-expo)";
-      }
-    });
+        el.style.width           = `${pw}px`;
+        el.style.height          = `${m.PILL_H}px`;
+        el.style.fontSize        = `${m.FONT}px`;
+        el.style.transformOrigin = `${pw / 2}px ${m.PILL_H / 2}px`;
+        el.style.transform       = `translate(${pos.x}px, ${pos.y}px) rotate(0rad)`;
+        /* Only add the smooth transition when motion is allowed */
+        if (!reducedMotion) {
+          el.style.transition = "transform 0.3s var(--ease-out-expo)";
+        }
+      });
+    };
+
+    layoutGrid();
+
+    let resizeTimer = 0;
+    const onResize = () => {
+      window.clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(() => {
+        if (!engineRef.current || parkedRef.current) {
+          layoutGrid();
+        }
+      }, 100);
+    };
+
+    const ro =
+      typeof ResizeObserver !== "undefined" ? new ResizeObserver(onResize) : null;
+    ro?.observe(container);
+    window.addEventListener("resize", onResize, { passive: true });
+
+    return () => {
+      window.clearTimeout(resizeTimer);
+      ro?.disconnect();
+      window.removeEventListener("resize", onResize);
+    };
   }, [pills, reducedMotion]);
 
   /* ── PHASE 2: Activate physics on first interaction ── */
