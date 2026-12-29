@@ -434,6 +434,7 @@ function Lightbox({ images, alts, title, hue, start, onClose }: LightboxState & 
           height={1500}
           quality={95}
           sizes="92vw"
+          unoptimized={images[i]?.endsWith(".svg")}
           draggable={false}
           style={{
             transform: `translate3d(${zoom.x}px, ${zoom.y}px, 0) scale(${zoom.scale})`,
@@ -561,6 +562,7 @@ function ProjectVisual({ project, hue, priority, eager, onOpen }: {
                       sizes="(max-width: 900px) 100vw, 55vw"
                       className="sd-img"
                       priority={priority && idx === 0}
+                      unoptimized={src.endsWith(".svg")}
                     />
                   )}
                 </div>
@@ -748,6 +750,14 @@ function ProjectSlide({ project, index, hue, eager, active, scrubActive, onOpen,
               type="button"
               onClick={() => onInspect?.(project.id, project.title, hue)}
               className="sd-card-link cs-demo"
+              style={{
+                background: "rgba(56,189,248,0.1)",
+                border: "1px solid rgba(56,189,248,0.35)",
+                borderRadius: "999px",
+                padding: "4px 12px",
+                color: "#38BDF8",
+                cursor: "pointer",
+              }}
               aria-label={`Inspect API and architecture for ${project.title}`}
             >
               <span>Inspect API &amp; Architecture</span>
@@ -1381,6 +1391,7 @@ export default function StickyDeckSection({
                                 height={300}
                                 quality={95}
                                 loading="lazy"
+                                unoptimized={src.endsWith(".svg")}
                                 /* breakpoint mirrors the 900px tile override
                                    in evolution.css — keep them in sync */
                                 sizes="(max-width: 900px) 260px, 290px"
